@@ -58,6 +58,7 @@ export const education = [
 
 export const certifications = [
   { name: 'Python Essentials 1', issuer: 'Cisco Networking Academy', detail: 'Foundational Python programming certification', year: 'Completed' },
+  { name: 'National Cadet crops', issuer: '1 Karnataka engineers mysore', detail: 'completeing 'B' and 'C' certification', year: '2023 to 2026' },
   { name: 'More certifications coming soon', issuer: 'Continuous learning', detail: 'Add your certificate title, issuer and credential link here.', year: 'In progress' }
 ]
 
